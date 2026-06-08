@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from app import askllm
 from app import SYSTEM_PROMPT
 
-st.title("Secure Bank Chat Bot")
+st.title("Secure Bank AML Guard Bot")
 
 load_dotenv()
 
